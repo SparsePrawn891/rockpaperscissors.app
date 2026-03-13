@@ -1,38 +1,95 @@
 .App {
   text-align: center;
+  margin-top: 50px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  color: black;
+  font-size: 2.5rem;
+  text-align: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.scoreboard {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.choices {
+  display: flex;
+  justify-content: center;
+  gap: 5px; /* Even smaller gap between the choices */
+  margin-bottom: 20px; /* Reduced margin for compact layout */
+}
+
+.choice {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+.choice-image {
+  width: 15px;  /* Super small image size */
+  height: 15px; /* Super small image size */
+  object-fit: contain;
+  margin-bottom: 3px; /* Even smaller margin */
+}
+
+.rock-image {
+  width: 15px;
+  height: 15px;
+}
+
+.choice-button {
+  padding: 5px 10px; /* Smaller button size */
+  font-size: 12px; /* Smaller font size */
+  cursor: pointer;
+  background-color: #4CAF50;
+  border: none;
+  border-radius: 8px;
   color: white;
+  transition: background-color 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+.choice-button:hover {
+  background-color: #45a049;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.result {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px; /* Reduced gap */
+  align-items: center;
+}
+
+.choice-result {
+  text-align: center;
+}
+
+.choice-result img {
+  width: 15px;  /* Even smaller result image size */
+  height: 15px; /* Even smaller result image size */
+  object-fit: contain;
+  margin-bottom: 3px; /* Smaller margin */
+}
+
+h2 {
+  font-size: 16px;  /* Smaller result text */
+  font-weight: bold;
+}
+
+.reset-button {
+  margin-top: 20px;
+  padding: 5px 10px;  /* Smaller reset button size */
+  font-size: 14px;  /* Smaller font size */
+  cursor: pointer;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.reset-button:hover {
+  background-color: #e53935;
 }
