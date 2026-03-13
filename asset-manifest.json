@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/rockpaperscissors/static/css/main.e6c13ad2.css",
+    "main.js": "/rockpaperscissors/static/js/main.ce83c0ef.js",
+    "static/js/453.c1957640.chunk.js": "/rockpaperscissors/static/js/453.c1957640.chunk.js",
+    "static/media/rock.png": "/rockpaperscissors/static/media/rock.fd140e91026ad9a61513.png",
+    "static/media/scissors.png": "/rockpaperscissors/static/media/scissors.b481c02ccb1b4fead1fb.png",
+    "static/media/paper.png": "/rockpaperscissors/static/media/paper.1463914adb73b1200300.png",
+    "index.html": "/rockpaperscissors/index.html",
+    "main.e6c13ad2.css.map": "/rockpaperscissors/static/css/main.e6c13ad2.css.map",
+    "main.ce83c0ef.js.map": "/rockpaperscissors/static/js/main.ce83c0ef.js.map",
+    "453.c1957640.chunk.js.map": "/rockpaperscissors/static/js/453.c1957640.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.ce83c0ef.js"
+  ]
+}
